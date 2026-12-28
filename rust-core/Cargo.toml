@@ -1,0 +1,16 @@
+[package]
+name = "velox_core"
+version = "1.0.0"
+edition = "2021"
+description = "Lightweight, zero-dependency Rust core engine for Velox Video Player"
+
+[lib]
+name = "velox_core"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "unwind"
